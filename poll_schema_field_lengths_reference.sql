@@ -1,0 +1,11 @@
+-- Reference: column sizes assumed by PollSystem frontend (poll-field-limits.ts)
+-- and Create Poll maxlength validation. Adjust DB columns OR frontend constants to match.
+--
+--   Polls.Title            NVARCHAR(200)
+--   Polls.Description      NVARCHAR(2000)
+--   PollOptions.OptionText NVARCHAR(500)
+--
+-- Example (run only if your columns are wider/narrower and you want parity):
+-- ALTER TABLE Polls ALTER COLUMN Title NVARCHAR(200) NOT NULL;
+-- ALTER TABLE Polls ALTER COLUMN Description NVARCHAR(2000) NULL;
+-- ALTER TABLE PollOptions ALTER COLUMN OptionText NVARCHAR(500) NOT NULL;

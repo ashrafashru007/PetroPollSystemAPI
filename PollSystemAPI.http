@@ -1,0 +1,6 @@
+@PollSystemAPI_HostAddress = http://localhost:5123
+
+GET {{PollSystemAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
